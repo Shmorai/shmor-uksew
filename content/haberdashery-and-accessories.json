@@ -1,5 +1,5 @@
 {
-  "updated": "2026-10-14",
+  "updated": "2026-12-01",
   "slug": "haberdashery-and-accessories",
   "title": "Sewing Accessories & Tools UK: The Haberdashery Essentials",
   "description": "The sewing tools and haberdashery worth owning: scissors, thread, pins, measuring tools, pressing kit and machine maintenance tools, for home and trade.",
@@ -47,6 +47,10 @@
     {
       "h2": "Machine care tools",
       "html": "<p>A lint brush, sewing machine oil (for machines that need it), small screwdrivers and spare needles keep a machine running between services.</p>"
+    },
+    {
+      "h2": "Storing wool, fabric and notions safely",
+      "html": "<p>Natural fibres such as wool attract clothes moths, whose larvae eat the fibres of the material they are in, according to English Heritage. Its advice is to store items clean in sealed bags or boxes, vacuum regularly around storage areas and check hanging items at least monthly. Our guide to <a href=\"/blog/protect-wool-and-yarn-from-clothes-moths/\">protecting wool and yarn from clothes moths</a> has the full routine. Keep needles, pins and rotary blades in lidded containers away from children and pets, and store thread out of direct sunlight.</p>"
     }
   ],
   "related": [
@@ -139,6 +143,12 @@
           "cta": "See list"
         }
       ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How should I store wool and fabric offcuts?",
+      "a": "Clean, in sealed bags or lidded boxes, and check them regularly. English Heritage advises regular vacuuming around storage and monthly checks for signs of moths such as holes, webbing and droppings."
     }
   ]
 }
