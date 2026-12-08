@@ -1,0 +1,90 @@
+{
+  "updated": "2026-12-08",
+  "date": "2026-12-08",
+  "type": "post",
+  "slug": "blog/how-to-sew-a-buttonhole-sewing-machine",
+  "title": "How to Sew a Buttonhole on a Sewing Machine",
+  "description": "How to sew a buttonhole on a sewing machine: one-step and four-step methods, marking, stabiliser, a test sample and how to cut the buttonhole open safely.",
+  "h1": "How to sew a buttonhole on a sewing machine: one-step and four-step methods",
+  "eyebrow": "Sewing techniques · Beginners",
+  "intro": "A neat buttonhole can make a handmade shirt, coat or cardigan look properly finished, and a messy one can ruin hours of work. Most home machines make them in either one step with a special foot or four steps you control yourself. This guide explains both, what to do before you sew, and how to cut the buttonhole open without cutting the stitches.",
+  "cardText": "Step-by-step buttonholes on a home sewing machine: one-step and four-step methods, plus the test sample that saves your project.",
+  "keywords": [
+    "how to sew a buttonhole",
+    "sewing machine buttonhole",
+    "one step buttonhole",
+    "four step buttonhole",
+    "buttonhole foot",
+    "how to cut a buttonhole open",
+    "buttonhole on stretch fabric",
+    "buttonhole stabiliser",
+    "automatic buttonhole sewing machine",
+    "sewing buttonholes for beginners",
+    "buttonhole length button size",
+    "buttonhole test sample"
+  ],
+  "sections": [
+    {
+      "h2": "One-step or four-step buttonhole?",
+      "html": "<p>Which method you use depends on your machine, so check your manual first. A <strong>one-step buttonhole</strong> uses a dedicated foot: you set the button size, and the machine sews the whole buttonhole, including the end reinforcement, then stops by itself. A <strong>four-step buttonhole</strong> is made by selecting a different stitch for each stage, so you stay in control of the length. Brother's instruction manual for one model notes that four-step buttonholes can be any length you need and work well for oversize buttons.</p><p>The exact buttons, lever and stitch names differ between makes and models, so treat this as a general guide and follow your own manual for the details. If you are still choosing a machine, our guide to <a href=\"/blog/how-to-choose-a-sewing-machine/\">how to choose a sewing machine</a> explains which features matter.</p>"
+    },
+    {
+      "h2": "Before you sew: prepare the fabric",
+      "html": "<ul><li><strong>Stabilise the fabric.</strong> Brother's manual recommends stabilising fabric before sewing a buttonhole, and attaching stabiliser to the back for stretch fabrics. Singer's support advice similarly suggests interfacing between the fabric layers and a temporary stabiliser underneath so the stitches are supported and the fabric does not pucker.</li><li><strong>Mark the buttonhole.</strong> Mark its position and length on the fabric. For a one-step foot, the length is set by the button size: on the Brother model in question the maximum is about 28mm, which is the button's diameter plus its thickness.</li><li><strong>Thread the machine properly.</strong> If stitches look uneven, our <a href=\"/blog/sewing-machine-tension-guide/\">tension guide</a> can help.</li><li><strong>Sew a test sample.</strong> Use scrap fabric with the same layers, interfacing and stabiliser as your project, and try the button through it before touching the real garment.</li></ul>"
+    },
+    {
+      "h2": "One-step buttonhole: the usual sequence",
+      "html": "<ol><li>Select the one-step buttonhole stitch and attach the buttonhole foot (Brother's manual calls it foot \"A\"); pass the upper thread through the hole in the foot first, if your manual says to.</li><li>Set the button size on the foot's button guide, using the button's diameter plus its thickness for odd-shaped buttons.</li><li>Line up the front end of your mark with the marks on the foot, then lower the presser foot. Do not push down on the front of the foot, as this reduces the gap the machine needs.</li><li>Pull the buttonhole lever down as far as it will go, hold the upper thread end gently and start sewing. The machine sews reinforcement stitches at the end and stops on its own.</li><li>Raise the foot, remove the fabric and return the lever to its original position.</li></ol><p>Our <a href=\"/blog/presser-feet-guide/\">presser feet guide</a> explains what the other feet in your kit do.</p>"
+    },
+    {
+      "h2": "Four-step buttonhole: the usual sequence",
+      "html": "<p>This follows the Brother manual's sequence for one model; yours may differ.</p><ol><li>Mark the buttonhole's start point, end point and length.</li><li>Fit the correct foot and select the left-side buttonhole stitch, then sew the left side to the length you want and stop.</li><li>Select the bar tack stitch and sew it; the machine stops automatically after the bar tack.</li><li>Select the right-side buttonhole stitch and sew to the same length as the left side, then stop.</li><li>Select the bar tack again and sew the second tie; the machine stops when it is complete.</li><li>Raise the foot, remove the fabric and open the buttonhole.</li></ol><p>Brother's manual adds that when you change stitch settings, you should make sure they all match, because mismatched settings can affect the result.</p>"
+    },
+    {
+      "h2": "How to cut a buttonhole open safely",
+      "html": "<p>Use a seam ripper rather than scissors if you can. The Brother manual's advice is to insert a pin inside one end bar tack to protect it, then cut toward the pin with the seam ripper, and to keep your hand and fingers out of the ripper's path. For keyhole buttonholes, the manual says to punch the rounded end with an eyelet punch, using protective sheeting under the fabric, and then cut open with the ripper.</p><p>Cut carefully: it is much easier to cut a little more later than to repair a cut through the stitching. If you are mending a garment rather than making one, see <a href=\"/blog/mend-clothes-sewing-repairs-that-last/\">mending clothes: sewing repairs that last</a>.</p>"
+    },
+    {
+      "h2": "Troubleshooting common buttonhole problems",
+      "html": "<ul><li><strong>Puckered or stretched stitching:</strong> add or change the stabiliser or interfacing, and check the fabric is not being pulled.</li><li><strong>The button does not fit:</strong> measure the button's diameter plus thickness again, and make a fresh test buttonhole.</li><li><strong>The machine won't start or finish the sequence:</strong> check the foot and lever positions, and read your manual's buttonhole section.</li><li><strong>Knit and jersey fabrics:</strong> use stabiliser and test first; our <a href=\"/blog/sewing-with-jersey-knits/\">guide to sewing with jersey knits</a> has more on stretch fabrics.</li></ul><p>If your machine's buttonhole function never seems to work properly, it may need a service; see our <a href=\"/sewing-machine-repairs/\">sewing machine repairs</a> page.</p>"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What is the difference between a one-step and a four-step buttonhole?",
+      "a": "A one-step buttonhole is sewn automatically with a special foot, which sets its length from the button size. A four-step buttonhole is made by selecting each stage yourself, so you control its length, which is useful for oversize buttons."
+    },
+    {
+      "q": "Do I need to stabilise fabric before sewing a buttonhole?",
+      "a": "Both Brother's manual and Singer's support advice recommend it: add stabiliser, and on some fabrics interfacing, so the stitches are supported and the fabric does not pucker."
+    },
+    {
+      "q": "How do I cut a machine buttonhole open?",
+      "a": "Protect one end bar tack with a pin, then cut toward the pin with a seam ripper, keeping your fingers out of its path, as described in Brother's manual."
+    },
+    {
+      "q": "How long should a buttonhole be?",
+      "a": "It depends on the button. Measure its diameter plus its thickness and test on a scrap, because a one-step foot sets length from the button size and a four-step buttonhole is sewn to the length you mark."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Brother Support: One-Step Buttonholes (instruction manual)",
+      "url": "https://support.brother.com/g/s/hf/htmldoc/hsm/om/888p5x/en/04_11_01.html"
+    },
+    {
+      "title": "Brother Support: Four-Step Buttonholes (instruction manual)",
+      "url": "https://support.brother.com/g/s/hf/htmldoc/hsm/om/888p5x/en/04_11_02.html"
+    },
+    {
+      "title": "Singer Help: 4-step buttonholes",
+      "url": "https://euhelp.singer.com/en-US/4-step-buttonholes-594712"
+    }
+  ],
+  "image": {
+    "src": "https://images.unsplash.com/photo-1497997092403-f091fcf5b6c4",
+    "alt": "Sewing machine presser foot with thread on dark cloth",
+    "credit": "Alexander Andrews",
+    "creditUrl": "https://unsplash.com/@alex_andrews"
+  }
+}

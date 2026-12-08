@@ -1,5 +1,5 @@
 {
-  "updated": "2026-10-14",
+  "updated": "2026-12-08",
   "slug": "overlockers-and-embroidery-machines",
   "title": "Overlockers, Coverstitch & Embroidery Machines UK Guide",
   "description": "Overlockers (sergers), coverstitch and embroidery machines explained: what they do, who needs one and what to check before you buy one in the UK.",
@@ -45,12 +45,20 @@
     {
       "h2": "Embroidery files and software",
       "html": "<p>Embroidery machines read design files in specific formats, often transferred by USB or wirelessly. Check which formats your machine accepts and whether editing software is included or sold separately. Start with stabiliser that suits the fabric: tear-away for wovens, cut-away for knits.</p>"
+    },
+    {
+      "h2": "Questions to ask before you buy or hire",
+      "html": "<ul><li><strong>What will you actually make?</strong> Knitwear and T-shirts reward an overlocker's stretch seams; woven garments still need a standard sewing machine for most other jobs. Most overlockers do not sew buttonholes, so see our guide to <a href=\"/blog/how-to-sew-a-buttonhole-sewing-machine/\">sewing a buttonhole on a sewing machine</a> for the machine you will use alongside one.</li><li><strong>Is threading manageable?</strong> Overlockers use several threads, so ask for a demonstration of the threading and tension adjustments.</li><li><strong>What does servicing look like?</strong> Ask who services the make in your area and what spare parts are available; our <a href=\"/sewing-machine-repairs/\">repairs page</a> explains your options.</li><li><strong>New, used or hired?</strong> If you are not sure it is for you, see <a href=\"/blog/sewing-machine-hire-vs-buy/\">hire or buy</a> and <a href=\"/blog/buying-a-used-sewing-machine/\">buying used</a> before you commit.</li></ul>"
     }
   ],
   "faqs": [
     {
       "q": "Do I need an overlocker?",
       "a": "Not to start sewing. A zigzag stitch can finish seams. But if you sew a lot of jersey or want professional finishes, an overlocker saves time."
+    },
+    {
+      "q": "Can an overlocker replace my sewing machine?",
+      "a": "For most people, no. An overlocker trims and finishes seams quickly, but most do not sew buttonholes or zips in the same way as a standard machine, so they are usually a second machine rather than a replacement."
     }
   ],
   "related": [
