@@ -1,5 +1,5 @@
 {
-  "updated": "2026-10-14",
+  "updated": "2026-12-10",
   "slug": "sewing-machine-hire",
   "nav": "Hire",
   "navOrder": 5,
@@ -43,12 +43,24 @@
     {
       "h2": "Look after a hired machine",
       "html": "<ul><li>Use the needles and thread supplied, or ask before changing.</li><li>Don’t oil it unless told to.</li><li>Report faults straight away rather than forcing it.</li><li>Return it clean, with all feet and accessories.</li></ul>"
+    },
+    {
+      "h2": "Your rights when you hire a machine",
+      "html": "<p>Hiring goods from a business is covered by the Consumer Rights Act 2015, which applies to hire contracts as well as sales: goods should be of satisfactory quality, fit for purpose and as described. That means a hired machine that arrives faulty, missing its foot pedal or unable to sew should be put right. Before you pay, ask in writing what is included (foot, pedal, bobbins, manual), the length of the hire, the deposit and when it is returned, and who pays for return carriage. Take photos of the machine when it arrives so any later dispute about damage is easier to settle. Citizens Advice explains what to do if a business will not fix a problem, and our guide to <a href=\"/blog/buying-sewing-machine-online-your-rights/\">your rights when buying a sewing machine online</a> covers similar ground for purchases.</p>"
     }
   ],
   "faqs": [
     {
       "q": "Can I rent an industrial sewing machine?",
       "a": "Some dealers and workshop suppliers offer hire or short-term arrangements. Ask about delivery, set-up and who services the machine during the hire."
+    },
+    {
+      "q": "What if the hired machine is faulty?",
+      "a": "Tell the hire business straight away and ask in writing for a repair or replacement. Consumer Rights Act protections apply to hire from a business, and Citizens Advice can explain your options if they will not help."
+    },
+    {
+      "q": "Should I take photos of a hired machine?",
+      "a": "Yes. Photos of the machine and its accessories when it arrives, and again before you return it, give you a record if there is a later dispute about damage or missing parts."
     }
   ],
   "related": [
